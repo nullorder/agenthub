@@ -16,8 +16,8 @@
 
 <!-- STATS:START -->
 <p align="center">
-  <a href="https://agenthub.nullorder.org"><img src="https://img.shields.io/badge/plugins-326-22d3ee?style=for-the-badge&labelColor=1e293b" alt="326 plugins" /></a>
-  <a href="https://agenthub.nullorder.org/#makers"><img src="https://img.shields.io/badge/authors-102-86efac?style=for-the-badge&labelColor=1e293b" alt="102 authors" /></a>
+  <a href="https://agenthub.nullorder.org"><img src="https://img.shields.io/badge/plugins-327-22d3ee?style=for-the-badge&labelColor=1e293b" alt="327 plugins" /></a>
+  <a href="https://agenthub.nullorder.org/#makers"><img src="https://img.shields.io/badge/authors-103-86efac?style=for-the-badge&labelColor=1e293b" alt="103 authors" /></a>
 </p>
 <!-- STATS:END -->
 

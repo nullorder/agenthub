@@ -2981,6 +2981,28 @@
       "license": "MIT"
     },
     {
+      "name": "kite",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/kitedotnew/kite-agent-plugins.git",
+        "path": "plugins/kite"
+      },
+      "description": "Connect Claude Code to Kite (kite.new), a design canvas your agents and your team share. Adds Kite's hosted MCP server and design skill so Claude draws real, editable layers (frames, text, components, auto layout) for app screens, user flows, landing pages and design systems in a file your team edits live.",
+      "version": "1.0.7",
+      "author": {
+        "username": "kitedotnew",
+        "name": "Kite"
+      },
+      "category": "design",
+      "tags": [
+        "skills",
+        "mcp-servers",
+        "design",
+        "ui-design"
+      ],
+      "license": "MIT"
+    },
+    {
       "name": "langsmith-tracing",
       "source": {
         "source": "github",
