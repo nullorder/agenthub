@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T21:31:03.630Z",
+  "generated_at": "2026-12-01T04:20:54.033Z",
   "source": "goatcounter",
   "range": {
     "start": "2024-01-01T00:00:00Z",
-    "end": "2026-11-29T22:00:00Z"
+    "end": "2026-12-01T05:00:00Z"
   },
   "plugins": {
     "caveman": 31,
@@ -22,10 +22,10 @@
     "product-skills": 3,
     "security-scanner-plugin": 3,
     "claude-council": 3,
+    "gauntlet": 3,
     "agentic-actions-auditor": 3,
     "code-to-prd": 3,
     "claude-context-optimizer": 2,
-    "gauntlet": 2,
     "gstack": 2,
     "compound-engineering": 2,
     "sutras": 2,
