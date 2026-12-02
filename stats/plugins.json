@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T04:20:54.033Z",
+  "generated_at": "2026-12-02T12:06:40.928Z",
   "source": "goatcounter",
   "range": {
     "start": "2024-01-01T00:00:00Z",
-    "end": "2026-12-01T05:00:00Z"
+    "end": "2026-12-02T13:00:00Z"
   },
   "plugins": {
     "caveman": 31,
@@ -23,6 +23,7 @@
     "security-scanner-plugin": 3,
     "claude-council": 3,
     "gauntlet": 3,
+    "astral-plugins": 3,
     "agentic-actions-auditor": 3,
     "code-to-prd": 3,
     "claude-context-optimizer": 2,
@@ -30,7 +31,6 @@
     "compound-engineering": 2,
     "sutras": 2,
     "hermes-tweet": 2,
-    "astral-plugins": 2,
     "usage-estimate": 2,
     "zai-cli": 2,
     "elixir-ls": 2,
