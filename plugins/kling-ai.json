@@ -1,0 +1,15 @@
+{
+  "name": "kling-ai",
+  "source": {
+    "source": "github",
+    "repo": "klingai-tech/claude-plugin"
+  },
+  "description": "Kling AI Global plugin for Claude Code. Generate and edit images, create videos, reuse Elements, and check tasks with a Global Kling account.",
+  "version": "1.4.0",
+  "author": {
+    "username": "klingai-tech"
+  },
+  "category": "design",
+  "license": "MIT",
+  "tags": ["mcp-servers", "skills", "image-generation", "video-generation"]
+}
