@@ -122,6 +122,27 @@
       "license": "CC-BY-SA-4.0"
     },
     {
+      "name": "akii-seo-ai-search-optimizer",
+      "source": {
+        "source": "github",
+        "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer"
+      },
+      "description": "Audit site and page SEO, structure content for direct answers and AI search, generate schema, and organize keyword research in Claude Code.",
+      "version": "3.0.4",
+      "author": {
+        "username": "akii-technologies-ltd",
+        "name": "Akii"
+      },
+      "category": "productivity",
+      "license": "MIT",
+      "tags": [
+        "skills",
+        "seo",
+        "aeo",
+        "geo"
+      ]
+    },
+    {
       "name": "ani-skills",
       "source": {
         "source": "github",
