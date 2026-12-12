@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T06:52:58.233Z",
+  "generated_at": "2026-12-12T06:51:13.705Z",
   "source": "goatcounter",
   "range": {
     "start": "2024-01-01T00:00:00Z",
-    "end": "2026-12-11T07:00:00Z"
+    "end": "2026-12-12T07:00:00Z"
   },
   "plugins": {
     "caveman": 38,
@@ -22,6 +22,7 @@
     "usage-estimate": 5,
     "gt-sdlc": 5,
     "meigen-ai-design": 5,
+    "security-scanner-plugin": 4,
     "astral-plugins": 4,
     "marketing-skills": 4,
     "clojure-lsp": 4,
@@ -30,11 +31,12 @@
     "stitch-build": 3,
     "wshobson-deployment-strategies": 3,
     "dart-analyzer": 3,
-    "security-scanner-plugin": 3,
     "llm-box": 3,
     "gauntlet": 3,
     "zai-cli": 3,
     "code-to-prd": 3,
+    "vercel-agent-skills": 2,
+    "stitch-utilities": 2,
     "developer-kit": 2,
     "developer-kit-python": 2,
     "developer-kit-typescript": 2,
@@ -44,6 +46,7 @@
     "say-summary": 2,
     "fetch-tweet": 2,
     "developer-kit-ai": 2,
+    "session-wrap": 2,
     "buddy-chat": 2,
     "lunch-reel": 2,
     "claude-hub": 2,
@@ -58,18 +61,18 @@
     "archetypes": 2,
     "dev-browser": 2,
     "a11y-audit": 2,
+    "wshobson-blockchain-web3": 1,
+    "wshobson-codebase-cleanup": 1,
     "wshobson-python-development": 1,
     "wshobson-developer-essentials": 1,
     "ccusage": 1,
     "wshobson-documentation-generation": 1,
-    "vercel-agent-skills": 1,
     "wshobson-code-documentation": 1,
     "yylo-skills": 1,
     "claude-scientific-skills": 1,
     "interactive-review": 1,
     "developer-kit-php": 1,
     "deed-page": 1,
-    "stitch-utilities": 1,
     "wshobson-security-compliance": 1,
     "claude-code-safety-net": 1,
     "wshobson-database-migrations": 1,
@@ -79,7 +82,6 @@
     "developer-kit-tools": 1,
     "google-calendar": 1,
     "agent-council": 1,
-    "session-wrap": 1,
     "wshobson-content-marketing": 1,
     "wshobson-multi-platform-apps": 1,
     "wshobson-frontend-mobile-security": 1,
@@ -94,9 +96,6 @@
     "wshobson-framework-migration": 1,
     "wshobson-seo-content-creation": 1,
     "wshobson-game-development": 1,
-    "wshobson-business-analytics": 1,
-    "wshobson-team-collaboration": 1,
-    "wshobson-security-scanning": 1,
-    "wshobson-tdd-workflows": 1
+    "wshobson-business-analytics": 1
   }
 }
