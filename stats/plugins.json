@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T06:51:13.705Z",
+  "generated_at": "2026-12-13T05:26:59.011Z",
   "source": "goatcounter",
   "range": {
     "start": "2024-01-01T00:00:00Z",
-    "end": "2026-12-12T07:00:00Z"
+    "end": "2026-12-13T06:00:00Z"
   },
   "plugins": {
-    "caveman": 38,
+    "caveman": 39,
     "agent-teams": 12,
     "iconify": 10,
     "ani-skills": 10,
@@ -95,7 +95,6 @@
     "wshobson-dependency-management": 1,
     "wshobson-framework-migration": 1,
     "wshobson-seo-content-creation": 1,
-    "wshobson-game-development": 1,
-    "wshobson-business-analytics": 1
+    "wshobson-game-development": 1
   }
 }
