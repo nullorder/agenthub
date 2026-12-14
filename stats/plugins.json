@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T05:26:59.011Z",
+  "generated_at": "2026-12-14T04:44:12.169Z",
   "source": "goatcounter",
   "range": {
     "start": "2024-01-01T00:00:00Z",
-    "end": "2026-12-13T06:00:00Z"
+    "end": "2026-12-14T05:00:00Z"
   },
   "plugins": {
     "caveman": 39,
@@ -23,6 +23,7 @@
     "gt-sdlc": 5,
     "meigen-ai-design": 5,
     "security-scanner-plugin": 4,
+    "gauntlet": 4,
     "astral-plugins": 4,
     "marketing-skills": 4,
     "clojure-lsp": 4,
@@ -32,7 +33,6 @@
     "wshobson-deployment-strategies": 3,
     "dart-analyzer": 3,
     "llm-box": 3,
-    "gauntlet": 3,
     "zai-cli": 3,
     "code-to-prd": 3,
     "vercel-agent-skills": 2,
