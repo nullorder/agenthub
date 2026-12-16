@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T11:05:13.510Z",
+  "generated_at": "2026-12-16T06:51:45.163Z",
   "source": "goatcounter",
   "range": {
     "start": "2024-01-01T00:00:00Z",
-    "end": "2026-12-15T12:00:00Z"
+    "end": "2026-12-16T07:00:00Z"
   },
   "plugins": {
-    "caveman": 41,
+    "caveman": 42,
     "agent-teams": 12,
     "iconify": 10,
     "ani-skills": 10,
@@ -64,6 +64,8 @@
     "archetypes": 2,
     "dev-browser": 2,
     "a11y-audit": 2,
+    "hashicorp-packer": 1,
+    "wshobson-kubernetes-operations": 1,
     "wshobson-javascript-typescript": 1,
     "wshobson-blockchain-web3": 1,
     "wshobson-codebase-cleanup": 1,
@@ -93,8 +95,6 @@
     "wshobson-incident-response": 1,
     "wshobson-backend-api-security": 1,
     "wshobson-database-cloud-optimization": 1,
-    "wshobson-unit-testing": 1,
-    "wshobson-machine-learning-ops": 1,
-    "wshobson-context-management": 1
+    "wshobson-unit-testing": 1
   }
 }
