@@ -1,0 +1,22 @@
+{
+  "name": "health-vietnam",
+  "source": {
+    "source": "github",
+    "repo": "healthvietnam/healthvietnam.com"
+  },
+  "description": "5 clinical & nutrition SKILL.md agent skills, zero-auth Remote MCP server (https://healthvietnam.com/mcp, 37 stateless calculators), 16 core (41 web) clinical tools, and 15-language health directory (informational, non-diagnostic).",
+  "version": "1.1.0",
+  "author": {
+    "username": "healthvietnam",
+    "name": "Health Vietnam"
+  },
+  "category": "other",
+  "license": "CC-BY-4.0",
+  "tags": [
+    "skills",
+    "mcp-servers",
+    "health",
+    "medical",
+    "nutrition"
+  ]
+}
