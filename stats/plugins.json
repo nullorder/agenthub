@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T21:58:55.457Z",
+  "generated_at": "2026-12-17T18:46:20.216Z",
   "source": "goatcounter",
   "range": {
     "start": "2024-01-01T00:00:00Z",
-    "end": "2026-12-16T22:00:00Z"
+    "end": "2026-12-17T19:00:00Z"
   },
   "plugins": {
     "caveman": 42,
@@ -64,6 +64,8 @@
     "archetypes": 2,
     "dev-browser": 2,
     "a11y-audit": 2,
+    "memory-palace": 1,
+    "google-workspace-cli": 1,
     "oracle": 1,
     "pm-go-to-market": 1,
     "hashicorp-packer": 1,
@@ -93,8 +95,6 @@
     "wshobson-content-marketing": 1,
     "wshobson-multi-platform-apps": 1,
     "wshobson-frontend-mobile-security": 1,
-    "wshobson-frontend-mobile-development": 1,
-    "wshobson-incident-response": 1,
-    "wshobson-backend-api-security": 1
+    "wshobson-frontend-mobile-development": 1
   }
 }
