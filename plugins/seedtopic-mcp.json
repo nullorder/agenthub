@@ -1,0 +1,22 @@
+{
+  "name": "seedtopic-mcp",
+  "source": {
+    "source": "github",
+    "repo": "Pocketaigc/seedtopic-mcp"
+  },
+  "description": "Zero-dependency Python 3.10+ stdio MCP server (v0.2.0, MIT) with offline zero-key --demo mode for Reddit subreddit rule catalog lookup, zero-credit deletion-risk and order previews, logged-out public visibility checks, and Reddit post/comment/OP-reply order management (https://seedtopic.com/api-docs?lang=en#mcp).",
+  "version": "0.2.0",
+  "author": {
+    "username": "Pocketaigc",
+    "name": "SeedTopic"
+  },
+  "category": "productivity",
+  "license": "MIT",
+  "tags": [
+    "mcp-servers",
+    "reddit",
+    "marketing",
+    "subreddit-rules",
+    "automation"
+  ]
+}
