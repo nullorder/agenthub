@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T18:46:20.216Z",
+  "generated_at": "2026-12-18T18:32:19.414Z",
   "source": "goatcounter",
   "range": {
     "start": "2024-01-01T00:00:00Z",
-    "end": "2026-12-17T19:00:00Z"
+    "end": "2026-12-18T19:00:00Z"
   },
   "plugins": {
     "caveman": 42,
@@ -19,11 +19,11 @@
     "feluda": 6,
     "abstract": 6,
     "claude-council": 5,
+    "gauntlet": 5,
     "usage-estimate": 5,
     "gt-sdlc": 5,
     "meigen-ai-design": 5,
     "security-scanner-plugin": 4,
-    "gauntlet": 4,
     "astral-plugins": 4,
     "marketing-skills": 4,
     "clojure-lsp": 4,
