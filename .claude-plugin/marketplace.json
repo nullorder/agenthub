@@ -427,7 +427,7 @@
         "repo": "MrMirhan/claude-buddy-chat"
       },
       "description": "End-to-end encrypted, quantum-resistant chat between Claude Code users: direct chats, groups and read receipts in a pane, with no server to run.",
-      "version": "0.21.2",
+      "version": "0.23.1",
       "author": {
         "username": "MrMirhan"
       },
