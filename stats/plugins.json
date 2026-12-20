@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T17:59:32.025Z",
+  "generated_at": "2026-12-20T18:05:10.526Z",
   "source": "goatcounter",
   "range": {
     "start": "2024-01-01T00:00:00Z",
-    "end": "2026-12-19T18:00:00Z"
+    "end": "2026-12-20T19:00:00Z"
   },
   "plugins": {
     "caveman": 42,
@@ -15,6 +15,7 @@
     "product-skills": 6,
     "compound-engineering": 6,
     "agentic-actions-auditor": 6,
+    "meigen-ai-design": 6,
     "c4-architecture": 6,
     "feluda": 6,
     "abstract": 6,
@@ -22,7 +23,6 @@
     "gauntlet": 5,
     "usage-estimate": 5,
     "gt-sdlc": 5,
-    "meigen-ai-design": 5,
     "security-scanner-plugin": 4,
     "astral-plugins": 4,
     "marketing-skills": 4,
