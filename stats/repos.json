@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:26:24.787Z",
+  "generated_at": "2026-12-22T19:48:40.244Z",
   "repos": {
     "ASCIT31/darkmoon-mcp-server": {
       "stars": 1,
@@ -16,7 +16,7 @@
       }
     },
     "Aaronontheweb/dotnet-skills": {
-      "stars": 1302,
+      "stars": 1303,
       "forks": 120,
       "watchers": 16,
       "issues": 5,
@@ -30,8 +30,8 @@
       }
     },
     "AgriciDaniel/claude-obsidian": {
-      "stars": 17269,
-      "forks": 1680,
+      "stars": 17283,
+      "forks": 1681,
       "watchers": 65,
       "issues": 36,
       "pushed_at": "2026-12-20T22:22:20Z",
@@ -68,11 +68,11 @@
       "release": null
     },
     "DataDog/pup": {
-      "stars": 1061,
+      "stars": 1063,
       "forks": 146,
       "watchers": 4,
-      "issues": 23,
-      "pushed_at": "2026-12-21T21:16:51Z",
+      "issues": 22,
+      "pushed_at": "2026-12-22T19:33:16Z",
       "language": "Rust",
       "archived": false,
       "release": {
@@ -82,10 +82,10 @@
       }
     },
     "DietrichGebert/ponytail": {
-      "stars": 217743,
-      "forks": 12841,
-      "watchers": 494,
-      "issues": 452,
+      "stars": 218248,
+      "forks": 12887,
+      "watchers": 495,
+      "issues": 453,
       "pushed_at": "2026-12-14T17:44:57Z",
       "language": "JavaScript",
       "archived": false,
@@ -96,7 +96,7 @@
       }
     },
     "DrCatHicks/learning-opportunities": {
-      "stars": 2649,
+      "stars": 2651,
       "forks": 96,
       "watchers": 20,
       "issues": 9,
@@ -106,11 +106,11 @@
       "release": null
     },
     "EveryInc/compound-engineering-plugin": {
-      "stars": 26537,
+      "stars": 26538,
       "forks": 2034,
       "watchers": 121,
-      "issues": 104,
-      "pushed_at": "2026-12-21T19:22:30Z",
+      "issues": 109,
+      "pushed_at": "2026-12-22T17:39:07Z",
       "language": "TypeScript",
       "archived": false,
       "release": {
@@ -120,10 +120,10 @@
       }
     },
     "Jeffallan/claude-skills": {
-      "stars": 12763,
-      "forks": 1275,
+      "stars": 12769,
+      "forks": 1277,
       "watchers": 79,
-      "issues": 13,
+      "issues": 15,
       "pushed_at": "2026-12-20T14:04:02Z",
       "language": "Python",
       "archived": false,
@@ -148,9 +148,9 @@
       }
     },
     "JuliusBrussee/caveman": {
-      "stars": 128050,
-      "forks": 7510,
-      "watchers": 267,
+      "stars": 128237,
+      "forks": 7521,
+      "watchers": 268,
       "issues": 195,
       "pushed_at": "2026-12-16T05:14:27Z",
       "language": "Go",
@@ -162,10 +162,10 @@
       }
     },
     "K-Dense-AI/claude-scientific-skills": {
-      "stars": 61242,
-      "forks": 5330,
+      "stars": 61377,
+      "forks": 5347,
       "watchers": 221,
-      "issues": 123,
+      "issues": 124,
       "pushed_at": "2026-12-21T09:16:34Z",
       "language": "Python",
       "archived": false,
@@ -190,7 +190,7 @@
       }
     },
     "LigphiDonk/Oh-my--paper": {
-      "stars": 757,
+      "stars": 758,
       "forks": 53,
       "watchers": 1,
       "issues": 8,
@@ -200,11 +200,11 @@
       "release": null
     },
     "Lum1104/Understand-Anything": {
-      "stars": 97283,
-      "forks": 8259,
-      "watchers": 301,
-      "issues": 330,
-      "pushed_at": "2026-12-21T15:06:26Z",
+      "stars": 97382,
+      "forks": 8266,
+      "watchers": 302,
+      "issues": 331,
+      "pushed_at": "2026-12-22T11:02:16Z",
       "language": "TypeScript",
       "archived": false,
       "release": {
@@ -224,8 +224,8 @@
       "release": null
     },
     "OthmanAdi/planning-with-files": {
-      "stars": 28709,
-      "forks": 2370,
+      "stars": 28727,
+      "forks": 2372,
       "watchers": 112,
       "issues": 8,
       "pushed_at": "2026-12-21T18:46:23Z",
@@ -266,7 +266,7 @@
       }
     },
     "SawyerHood/dev-browser": {
-      "stars": 6788,
+      "stars": 6790,
       "forks": 449,
       "watchers": 17,
       "issues": 32,
@@ -283,8 +283,8 @@
       "stars": 43,
       "forks": 3,
       "watchers": 0,
-      "issues": 0,
-      "pushed_at": "2026-12-21T19:24:47Z",
+      "issues": 1,
+      "pushed_at": "2026-12-22T17:07:20Z",
       "language": "Python",
       "archived": false,
       "release": {
@@ -298,7 +298,7 @@
       "forks": 25,
       "watchers": 2,
       "issues": 1,
-      "pushed_at": "2026-12-21T17:46:12Z",
+      "pushed_at": "2026-12-22T09:20:52Z",
       "language": "TypeScript",
       "archived": false,
       "release": {
@@ -308,11 +308,11 @@
       }
     },
     "affaan-m/everything-claude-code": {
-      "stars": 326242,
-      "forks": 47647,
-      "watchers": 1582,
-      "issues": 197,
-      "pushed_at": "2026-12-21T17:24:16Z",
+      "stars": 326732,
+      "forks": 47686,
+      "watchers": 1586,
+      "issues": 211,
+      "pushed_at": "2026-12-22T11:17:20Z",
       "language": "JavaScript",
       "archived": false,
       "release": {
@@ -323,7 +323,7 @@
     },
     "agenticnotetaking/arscontexta": {
       "stars": 3536,
-      "forks": 231,
+      "forks": 232,
       "watchers": 32,
       "issues": 35,
       "pushed_at": "2026-02-24T23:54:21Z",
@@ -366,7 +366,7 @@
       }
     },
     "akin-ozer/cc-devops-skills": {
-      "stars": 354,
+      "stars": 355,
       "forks": 39,
       "watchers": 2,
       "issues": 8,
@@ -404,9 +404,9 @@
       }
     },
     "alirezarezvani/claude-skills": {
-      "stars": 31517,
-      "forks": 4288,
-      "watchers": 234,
+      "stars": 31544,
+      "forks": 4289,
+      "watchers": 236,
       "issues": 30,
       "pushed_at": "2026-12-05T05:05:04Z",
       "language": "Python",
@@ -429,7 +429,7 @@
     },
     "anistark/feluda": {
       "stars": 487,
-      "forks": 36,
+      "forks": 37,
       "watchers": 3,
       "issues": 14,
       "pushed_at": "2026-12-21T05:20:35Z",
@@ -476,7 +476,7 @@
       "forks": 47,
       "watchers": 1,
       "issues": 7,
-      "pushed_at": "2026-12-21T05:19:32Z",
+      "pushed_at": "2026-12-22T17:59:48Z",
       "language": "Python",
       "archived": false,
       "release": {
@@ -487,7 +487,7 @@
     },
     "automazeio/ccpm": {
       "stars": 8519,
-      "forks": 839,
+      "forks": 836,
       "watchers": 40,
       "issues": 2,
       "pushed_at": "2026-11-04T13:13:23Z",
@@ -496,10 +496,10 @@
       "release": null
     },
     "blader/humanizer": {
-      "stars": 83237,
-      "forks": 6642,
-      "watchers": 315,
-      "issues": 8,
+      "stars": 83530,
+      "forks": 6661,
+      "watchers": 314,
+      "issues": 9,
       "pushed_at": "2026-12-19T23:47:48Z",
       "language": "Python",
       "archived": false,
@@ -510,7 +510,7 @@
       }
     },
     "blader/napkin": {
-      "stars": 873,
+      "stars": 878,
       "forks": 74,
       "watchers": 6,
       "issues": 2,
@@ -564,7 +564,7 @@
       }
     },
     "dagger/container-use": {
-      "stars": 4122,
+      "stars": 4123,
       "forks": 219,
       "watchers": 11,
       "issues": 50,
@@ -598,8 +598,8 @@
       "release": null
     },
     "dominikmartn/nothing-design-skill": {
-      "stars": 2966,
-      "forks": 174,
+      "stars": 2967,
+      "forks": 175,
       "watchers": 9,
       "issues": 4,
       "pushed_at": "2026-11-10T06:19:59Z",
@@ -622,7 +622,7 @@
       "forks": 15,
       "watchers": 0,
       "issues": 1,
-      "pushed_at": "2026-12-15T10:33:00Z",
+      "pushed_at": "2026-12-22T10:33:05Z",
       "language": "JavaScript",
       "archived": false,
       "release": {
@@ -635,14 +635,14 @@
       "stars": 620,
       "forks": 59,
       "watchers": 5,
-      "issues": 6,
-      "pushed_at": "2026-12-21T19:47:35Z",
+      "issues": 5,
+      "pushed_at": "2026-12-22T09:58:51Z",
       "language": "Python",
       "archived": false,
       "release": {
-        "tag": "v0.9.1",
-        "url": "https://github.com/elastic/agent-skills/releases/tag/v0.9.1",
-        "published_at": "2026-12-17T16:19:39Z"
+        "tag": "v0.9.2",
+        "url": "https://github.com/elastic/agent-skills/releases/tag/v0.9.2",
+        "published_at": "2026-12-22T09:58:52Z"
       }
     },
     "f-o-x11/deed-page-skill": {
@@ -660,7 +660,7 @@
       }
     },
     "feiskyer/claude-code-settings": {
-      "stars": 1700,
+      "stars": 1702,
       "forks": 240,
       "watchers": 15,
       "issues": 3,
@@ -684,11 +684,11 @@
       }
     },
     "garrytan/gstack": {
-      "stars": 145266,
+      "stars": 145409,
       "forks": 21496,
-      "watchers": 757,
-      "issues": 76,
-      "pushed_at": "2026-12-21T21:22:56Z",
+      "watchers": 758,
+      "issues": 91,
+      "pushed_at": "2026-12-22T19:43:50Z",
       "language": "TypeScript",
       "archived": false,
       "release": {
@@ -698,11 +698,11 @@
       }
     },
     "gastownhall/beads": {
-      "stars": 29764,
+      "stars": 29778,
       "forks": 2006,
       "watchers": 91,
-      "issues": 1920,
-      "pushed_at": "2026-12-21T20:59:51Z",
+      "issues": 1929,
+      "pushed_at": "2026-12-22T01:53:31Z",
       "language": "Go",
       "archived": false,
       "release": {
@@ -712,7 +712,7 @@
       }
     },
     "gemini-cli-extensions/conductor": {
-      "stars": 3905,
+      "stars": 3912,
       "forks": 310,
       "watchers": 43,
       "issues": 80,
@@ -754,21 +754,21 @@
       "forks": 64,
       "watchers": 9,
       "issues": 12,
-      "pushed_at": "2026-12-21T21:17:14Z",
+      "pushed_at": "2026-12-21T21:28:46Z",
       "language": "Python",
       "archived": false,
       "release": {
-        "tag": "flow-next-v9.20.3",
-        "url": "https://github.com/gmickel/flow-next/releases/tag/flow-next-v9.20.3",
-        "published_at": "2026-12-12T21:46:36Z"
+        "tag": "flow-next-v9.21.0",
+        "url": "https://github.com/gmickel/flow-next/releases/tag/flow-next-v9.21.0",
+        "published_at": "2026-12-21T21:29:05Z"
       }
     },
     "google-labs-code/stitch-skills": {
-      "stars": 18651,
-      "forks": 1658,
+      "stars": 18730,
+      "forks": 1659,
       "watchers": 79,
-      "issues": 22,
-      "pushed_at": "2026-12-21T19:22:55Z",
+      "issues": 21,
+      "pushed_at": "2026-12-22T04:53:56Z",
       "language": "TypeScript",
       "archived": false,
       "release": {
@@ -778,11 +778,11 @@
       }
     },
     "grafana/mcp-grafana": {
-      "stars": 3808,
-      "forks": 544,
+      "stars": 3811,
+      "forks": 545,
       "watchers": 116,
-      "issues": 139,
-      "pushed_at": "2026-12-21T18:22:50Z",
+      "issues": 142,
+      "pushed_at": "2026-12-22T18:22:40Z",
       "language": "Go",
       "archived": false,
       "release": {
@@ -792,7 +792,7 @@
       }
     },
     "greggh/claude-code.nvim": {
-      "stars": 2103,
+      "stars": 2102,
       "forks": 73,
       "watchers": 11,
       "issues": 92,
@@ -817,7 +817,7 @@
     },
     "hashicorp/agent-skills": {
       "stars": 959,
-      "forks": 138,
+      "forks": 139,
       "watchers": 15,
       "issues": 14,
       "pushed_at": "2026-11-04T01:26:37Z",
@@ -830,7 +830,7 @@
       }
     },
     "healthvietnam/healthvietnam.com": {
-      "stars": 6,
+      "stars": 7,
       "forks": 0,
       "watchers": 1,
       "issues": 0,
@@ -858,7 +858,7 @@
       }
     },
     "hex/claude-council": {
-      "stars": 1001,
+      "stars": 1003,
       "forks": 114,
       "watchers": 6,
       "issues": 0,
@@ -886,11 +886,11 @@
       }
     },
     "hyhmrright/brooks-lint": {
-      "stars": 1624,
+      "stars": 1623,
       "forks": 77,
       "watchers": 4,
       "issues": 0,
-      "pushed_at": "2026-12-21T16:14:22Z",
+      "pushed_at": "2026-12-22T16:39:10Z",
       "language": "JavaScript",
       "archived": false,
       "release": {
@@ -910,10 +910,10 @@
       "release": null
     },
     "jarrodwatts/claude-hud": {
-      "stars": 29428,
-      "forks": 1362,
+      "stars": 29432,
+      "forks": 1361,
       "watchers": 36,
-      "issues": 17,
+      "issues": 18,
       "pushed_at": "2026-12-17T14:23:40Z",
       "language": "JavaScript",
       "archived": false,
@@ -938,8 +938,8 @@
       }
     },
     "jordanrendric/claude-video-vision": {
-      "stars": 1660,
-      "forks": 203,
+      "stars": 1667,
+      "forks": 204,
       "watchers": 10,
       "issues": 16,
       "pushed_at": "2026-10-14T21:23:24Z",
@@ -952,17 +952,17 @@
       }
     },
     "kenryu42/claude-code-safety-net": {
-      "stars": 2271,
+      "stars": 2275,
       "forks": 108,
       "watchers": 10,
-      "issues": 7,
-      "pushed_at": "2026-12-21T01:38:53Z",
+      "issues": 8,
+      "pushed_at": "2026-12-22T18:21:47Z",
       "language": "TypeScript",
       "archived": false,
       "release": {
-        "tag": "v2.10.2",
-        "url": "https://github.com/kenryu42/cc-safety-net/releases/tag/v2.10.2",
-        "published_at": "2026-12-21T01:39:35Z"
+        "tag": "v2.10.3",
+        "url": "https://github.com/kenryu42/cc-safety-net/releases/tag/v2.10.3",
+        "published_at": "2026-12-22T08:25:06Z"
       }
     },
     "kitedotnew/kite-agent-plugins": {
@@ -1014,8 +1014,8 @@
       "release": null
     },
     "nizos/tdd-guard": {
-      "stars": 2412,
-      "forks": 200,
+      "stars": 2411,
+      "forks": 199,
       "watchers": 16,
       "issues": 23,
       "pushed_at": "2026-12-06T17:14:39Z",
@@ -1028,7 +1028,7 @@
       }
     },
     "nowork-studio/NotFair": {
-      "stars": 4430,
+      "stars": 4431,
       "forks": 554,
       "watchers": 18,
       "issues": 6,
@@ -1038,7 +1038,7 @@
       "release": null
     },
     "numman-ali/n-skills": {
-      "stars": 1051,
+      "stars": 1052,
       "forks": 107,
       "watchers": 15,
       "issues": 59,
@@ -1055,14 +1055,14 @@
       "stars": 4601,
       "forks": 427,
       "watchers": 23,
-      "issues": 9,
-      "pushed_at": "2026-12-21T21:24:37Z",
+      "issues": 14,
+      "pushed_at": "2026-12-22T19:39:49Z",
       "language": "Shell",
       "archived": false,
       "release": {
-        "tag": "v12.1.1",
-        "url": "https://github.com/nyldn/claude-octopus/releases/tag/v12.1.1",
-        "published_at": "2026-12-21T06:14:01Z"
+        "tag": "v12.1.2",
+        "url": "https://github.com/nyldn/claude-octopus/releases/tag/v12.1.2",
+        "published_at": "2026-12-22T15:49:45Z"
       }
     },
     "obra/superpowers-chrome": {
@@ -1080,24 +1080,24 @@
       }
     },
     "oliver-kriska/claude-elixir-phoenix": {
-      "stars": 581,
+      "stars": 582,
       "forks": 47,
       "watchers": 13,
-      "issues": 26,
-      "pushed_at": "2026-12-21T12:01:51Z",
+      "issues": 18,
+      "pushed_at": "2026-12-22T16:06:53Z",
       "language": "Python",
       "archived": false,
       "release": {
-        "tag": "v3.3.1",
-        "url": "https://github.com/oliver-kriska/claude-elixir-phoenix/releases/tag/v3.3.1",
-        "published_at": "2026-12-21T12:02:04Z"
+        "tag": "v3.3.4",
+        "url": "https://github.com/oliver-kriska/claude-elixir-phoenix/releases/tag/v3.3.4",
+        "published_at": "2026-12-22T16:06:55Z"
       }
     },
     "openai/codex-plugin-cc": {
-      "stars": 36091,
-      "forks": 2510,
+      "stars": 36115,
+      "forks": 2512,
       "watchers": 97,
-      "issues": 559,
+      "issues": 560,
       "pushed_at": "2026-07-08T00:17:31Z",
       "language": "JavaScript",
       "archived": false,
@@ -1111,8 +1111,8 @@
       "stars": 17,
       "forks": 5,
       "watchers": 1,
-      "issues": 3,
-      "pushed_at": "2026-12-21T19:26:55Z",
+      "issues": 6,
+      "pushed_at": "2026-12-22T19:45:49Z",
       "language": "TypeScript",
       "archived": false,
       "release": {
@@ -1122,8 +1122,8 @@
       }
     },
     "phuryn/pm-skills": {
-      "stars": 28886,
-      "forks": 2894,
+      "stars": 28907,
+      "forks": 2896,
       "watchers": 214,
       "issues": 54,
       "pushed_at": "2026-11-08T23:10:04Z",
@@ -1146,7 +1146,7 @@
       "release": null
     },
     "revfactory/harness": {
-      "stars": 9479,
+      "stars": 9480,
       "forks": 1355,
       "watchers": 56,
       "issues": 8,
@@ -1160,25 +1160,25 @@
       }
     },
     "ruvnet/ruflo": {
-      "stars": 84880,
-      "forks": 9980,
+      "stars": 84955,
+      "forks": 9983,
       "watchers": 484,
-      "issues": 675,
-      "pushed_at": "2026-12-21T09:17:17Z",
+      "issues": 679,
+      "pushed_at": "2026-12-22T07:34:23Z",
       "language": "TypeScript",
       "archived": false,
       "release": {
-        "tag": "v3.88.0",
-        "url": "https://github.com/ruvnet/ruflo/releases/tag/v3.88.0",
-        "published_at": "2026-12-14T02:50:29Z"
+        "tag": "v3.88.1",
+        "url": "https://github.com/ruvnet/ruflo/releases/tag/v3.88.1",
+        "published_at": "2026-12-22T07:51:34Z"
       }
     },
     "ryoppippi/ccusage": {
-      "stars": 20006,
-      "forks": 987,
+      "stars": 20017,
+      "forks": 989,
       "watchers": 27,
-      "issues": 28,
-      "pushed_at": "2026-12-21T20:24:34Z",
+      "issues": 24,
+      "pushed_at": "2026-12-22T13:45:06Z",
       "language": "Rust",
       "archived": false,
       "release": {
@@ -1188,7 +1188,7 @@
       }
     },
     "sangrokjung/claude-forge": {
-      "stars": 909,
+      "stars": 910,
       "forks": 182,
       "watchers": 7,
       "issues": 34,
@@ -1282,17 +1282,17 @@
       "release": null
     },
     "snyk/agent-scan": {
-      "stars": 3373,
+      "stars": 3376,
       "forks": 325,
       "watchers": 13,
-      "issues": 31,
-      "pushed_at": "2026-12-21T14:14:05Z",
+      "issues": 33,
+      "pushed_at": "2026-12-22T16:19:42Z",
       "language": "Python",
       "archived": false,
       "release": {
-        "tag": "v0.7.4",
-        "url": "https://github.com/snyk/agent-scan/releases/tag/v0.7.4",
-        "published_at": "2026-12-10T09:27:25Z"
+        "tag": "v0.7.5",
+        "url": "https://github.com/snyk/agent-scan/releases/tag/v0.7.5",
+        "published_at": "2026-12-22T12:17:45Z"
       }
     },
     "st0012/ruby-skills": {
@@ -1320,10 +1320,10 @@
       }
     },
     "supabase/agent-skills": {
-      "stars": 3266,
-      "forks": 310,
+      "stars": 3268,
+      "forks": 311,
       "watchers": 14,
-      "issues": 575,
+      "issues": 578,
       "pushed_at": "2026-12-17T16:52:45Z",
       "language": "TypeScript",
       "archived": false,
@@ -1358,17 +1358,17 @@
       }
     },
     "thedotmack/claude-mem": {
-      "stars": 123719,
-      "forks": 10904,
-      "watchers": 376,
-      "issues": 120,
-      "pushed_at": "2026-12-21T21:17:03Z",
+      "stars": 123850,
+      "forks": 10909,
+      "watchers": 377,
+      "issues": 106,
+      "pushed_at": "2026-12-22T19:48:33Z",
       "language": "TypeScript",
       "archived": false,
       "release": {
-        "tag": "v17.18.0",
-        "url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.18.0",
-        "published_at": "2026-12-21T09:50:32Z"
+        "tag": "v17.18.1",
+        "url": "https://github.com/thedotmack/claude-mem/releases/tag/v17.18.1",
+        "published_at": "2026-12-21T22:29:05Z"
       }
     },
     "timescale/pg-aiguide": {
@@ -1386,20 +1386,20 @@
       }
     },
     "trailofbits/skills": {
-      "stars": 9077,
-      "forks": 806,
+      "stars": 9098,
+      "forks": 810,
       "watchers": 68,
-      "issues": 189,
+      "issues": 190,
       "pushed_at": "2026-12-17T16:36:14Z",
       "language": "Python",
       "archived": false,
       "release": null
     },
     "vercel-labs/agent-skills": {
-      "stars": 36199,
-      "forks": 3183,
+      "stars": 36230,
+      "forks": 3187,
       "watchers": 132,
-      "issues": 217,
+      "issues": 218,
       "pushed_at": "2026-12-11T12:34:38Z",
       "language": "JavaScript",
       "archived": false,
@@ -1410,11 +1410,11 @@
       }
     },
     "wshobson/agents": {
-      "stars": 44007,
-      "forks": 4649,
-      "watchers": 313,
-      "issues": 14,
-      "pushed_at": "2026-12-21T20:42:08Z",
+      "stars": 44038,
+      "forks": 4655,
+      "watchers": 312,
+      "issues": 13,
+      "pushed_at": "2026-12-22T19:24:50Z",
       "language": "Python",
       "archived": false,
       "release": null
@@ -1434,10 +1434,10 @@
       }
     },
     "zilliztech/memsearch": {
-      "stars": 3096,
-      "forks": 326,
+      "stars": 3100,
+      "forks": 325,
       "watchers": 10,
-      "issues": 269,
+      "issues": 271,
       "pushed_at": "2026-12-18T10:23:16Z",
       "language": "Python",
       "archived": false,
