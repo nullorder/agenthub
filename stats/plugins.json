@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T19:45:28.471Z",
+  "generated_at": "2026-12-24T19:43:50.312Z",
   "source": "goatcounter",
   "range": {
     "start": "2024-01-01T00:00:00Z",
-    "end": "2026-12-23T20:00:00Z"
+    "end": "2026-12-24T20:00:00Z"
   },
   "plugins": {
-    "caveman": 42,
+    "caveman": 43,
     "agent-teams": 12,
     "ani-skills": 11,
     "iconify": 10,
@@ -64,6 +64,7 @@
     "archetypes": 2,
     "dev-browser": 2,
     "a11y-audit": 2,
+    "self-improving-agent": 1,
     "claude-video-vision": 1,
     "memory-palace": 1,
     "google-workspace-cli": 1,
@@ -94,7 +95,6 @@
     "google-calendar": 1,
     "agent-council": 1,
     "wshobson-content-marketing": 1,
-    "wshobson-multi-platform-apps": 1,
-    "wshobson-frontend-mobile-security": 1
+    "wshobson-multi-platform-apps": 1
   }
 }
