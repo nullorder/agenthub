@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T19:30:32.890Z",
+  "generated_at": "2026-12-26T18:33:44.830Z",
   "source": "goatcounter",
   "range": {
     "start": "2024-01-01T00:00:00Z",
-    "end": "2026-12-25T20:00:00Z"
+    "end": "2026-12-26T19:00:00Z"
   },
   "plugins": {
     "caveman": 43,
@@ -64,6 +64,7 @@
     "archetypes": 2,
     "dev-browser": 2,
     "a11y-audit": 2,
+    "building-secure-contracts": 1,
     "self-improving-agent": 1,
     "claude-video-vision": 1,
     "memory-palace": 1,
@@ -92,9 +93,6 @@
     "youtube-digest": 1,
     "claude-elixir-phoenix": 1,
     "developer-kit-tools": 1,
-    "google-calendar": 1,
-    "agent-council": 1,
-    "wshobson-content-marketing": 1,
-    "wshobson-multi-platform-apps": 1
+    "google-calendar": 1
   }
 }
