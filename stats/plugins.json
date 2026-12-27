@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-26T18:33:44.830Z",
+  "generated_at": "2026-12-27T18:39:50.533Z",
   "source": "goatcounter",
   "range": {
     "start": "2024-01-01T00:00:00Z",
-    "end": "2026-12-26T19:00:00Z"
+    "end": "2026-12-27T19:00:00Z"
   },
   "plugins": {
-    "caveman": 43,
-    "agent-teams": 12,
+    "caveman": 44,
+    "agent-teams": 13,
     "ani-skills": 11,
     "iconify": 10,
     "plugin-eval": 8,
     "bmad-plugin": 7,
+    "abstract": 7,
     "product-skills": 6,
     "compound-engineering": 6,
     "agentic-actions-auditor": 6,
     "meigen-ai-design": 6,
     "c4-architecture": 6,
     "feluda": 6,
-    "abstract": 6,
     "claude-council": 5,
     "gauntlet": 5,
     "usage-estimate": 5,
     "gt-sdlc": 5,
+    "startup-business-analyst": 5,
     "security-scanner-plugin": 4,
     "astral-plugins": 4,
     "marketing-skills": 4,
     "clojure-lsp": 4,
-    "startup-business-analyst": 4,
     "tech-decision-tools": 3,
     "stitch-build": 3,
     "wshobson-error-debugging": 3,
@@ -36,6 +36,7 @@
     "llm-box": 3,
     "zai-cli": 3,
     "code-to-prd": 3,
+    "self-improving-agent": 2,
     "vercel-agent-skills": 2,
     "stitch-utilities": 2,
     "developer-kit": 2,
@@ -65,7 +66,6 @@
     "dev-browser": 2,
     "a11y-audit": 2,
     "building-secure-contracts": 1,
-    "self-improving-agent": 1,
     "claude-video-vision": 1,
     "memory-palace": 1,
     "google-workspace-cli": 1,
@@ -92,7 +92,6 @@
     "developer-kit-devops": 1,
     "youtube-digest": 1,
     "claude-elixir-phoenix": 1,
-    "developer-kit-tools": 1,
-    "google-calendar": 1
+    "developer-kit-tools": 1
   }
 }
