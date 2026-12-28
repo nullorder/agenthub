@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T18:39:50.533Z",
+  "generated_at": "2026-12-28T23:35:57.092Z",
   "source": "goatcounter",
   "range": {
     "start": "2024-01-01T00:00:00Z",
-    "end": "2026-12-27T19:00:00Z"
+    "end": "2026-12-29T00:00:00Z"
   },
   "plugins": {
-    "caveman": 44,
+    "caveman": 45,
     "agent-teams": 13,
     "ani-skills": 11,
     "iconify": 10,
@@ -36,6 +36,7 @@
     "llm-box": 3,
     "zai-cli": 3,
     "code-to-prd": 3,
+    "presentations": 2,
     "self-improving-agent": 2,
     "vercel-agent-skills": 2,
     "stitch-utilities": 2,
@@ -91,7 +92,6 @@
     "wshobson-database-migrations": 1,
     "developer-kit-devops": 1,
     "youtube-digest": 1,
-    "claude-elixir-phoenix": 1,
-    "developer-kit-tools": 1
+    "claude-elixir-phoenix": 1
   }
 }
