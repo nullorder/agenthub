@@ -1,0 +1,21 @@
+{
+  "name": "bulkpublish",
+  "source": {
+    "source": "github",
+    "repo": "bulkpublish/bulkpublish-ai-toolkit"
+  },
+  "description": "BulkPublish (https://www.bulkpublish.com) skills and hosted MCP server to schedule and publish posts to 15 social networks, manage the inbox and comments, and read analytics. Needs a BulkPublish account; there is a free plan.",
+  "version": "1.24.2",
+  "author": {
+    "username": "bulkpublish"
+  },
+  "category": "productivity",
+  "license": "MIT",
+  "tags": [
+    "skills",
+    "mcp-servers",
+    "social-media",
+    "scheduling",
+    "analytics"
+  ]
+}
