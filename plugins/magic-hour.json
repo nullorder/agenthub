@@ -1,0 +1,22 @@
+{
+  "name": "magic-hour",
+  "source": {
+    "source": "github",
+    "repo": "magichourhq/skills"
+  },
+  "description": "Create and edit videos, images and audio with Magic Hour: 23 skills plus the hosted MCP server at https://mcp.magichour.ai/. Covers image to video, face swap, lip sync and dubbing. Needs a Magic Hour account; generation uses its credits.",
+  "version": "1.9.2",
+  "author": {
+    "username": "magichourhq",
+    "name": "Magic Hour"
+  },
+  "category": "design",
+  "license": "MIT",
+  "tags": [
+    "skills",
+    "mcp-servers",
+    "video",
+    "image",
+    "audio"
+  ]
+}
