@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T23:35:57.092Z",
+  "generated_at": "2026-12-29T21:00:19.030Z",
   "source": "goatcounter",
   "range": {
     "start": "2024-01-01T00:00:00Z",
-    "end": "2026-12-29T00:00:00Z"
+    "end": "2026-12-29T22:00:00Z"
   },
   "plugins": {
     "caveman": 45,
