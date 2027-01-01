@@ -1,0 +1,24 @@
+{
+  "name": "martllm",
+  "source": {
+    "source": "git-subdir",
+    "url": "https://github.com/AL-Global-Org/martllm-claude-plugin.git",
+    "path": "plugins/martllm"
+  },
+  "description": "Make and edit pictures, start videos, music, speech and 3D, make video ads and price any request with one MartLLM account (https://martllm.com). 11 skills, /martllm:balance and two hosted MCP servers: https://api.martllm.com/mcp/connect (sign in in the browser) and https://api.martllm.com/mcp/public (keyless price catalog). Generation uses the account's prepaid balance.",
+  "version": "1.2.4",
+  "author": {
+    "username": "AL-Global-Org",
+    "name": "MartLLM"
+  },
+  "category": "design",
+  "license": "MIT",
+  "tags": [
+    "skills",
+    "commands",
+    "mcp-servers",
+    "video",
+    "image",
+    "audio"
+  ]
+}
